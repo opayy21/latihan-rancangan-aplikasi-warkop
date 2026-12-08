@@ -2,7 +2,7 @@
 Next.js 15 + TypeScript. Menu digital dengan keranjang; pesanan dikirim ke WhatsApp kasir.
 
     npm install
-    cp .env.example .env.local   # isi nomor WhatsApp
+    cp .env.example .env.local   # nomorwa
     npm run dev                  # http://localhost:3000
 
 Ubah menu & harga di `app/data.ts`. Harga di sana hanya contoh.
